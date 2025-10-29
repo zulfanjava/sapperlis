@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Syarikat Air Perlis</title>
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .login-container {
+      max-width: 400px;
+      margin: 4rem auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+    
+    .login-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    
+    .login-header h1 {
+      color: #003366;
+      margin-bottom: 0.5rem;
+    }
+    
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      color: #333;
+      font-weight: 600;
+    }
+    
+    .form-group input {
+      width: 100%;
+      padding: 0.8rem;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    
+    .login-btn-full {
+      width: 100%;
+      padding: 1rem;
+      background: linear-gradient(135deg, #003366, #004080);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    
+    .login-btn-full:hover {
+      background: linear-gradient(135deg, #004080, #0055aa);
+    }
+    
+    .login-links {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+    
+    .login-links a {
+      color: #003366;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <a href="../index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 12px;">
+        <div class="logo-mark">SAP</div>
+        <div class="logo-text">
+          <div>Syarikat Air Perlis</div>
+          <div class="tagline">Air Bersih, Hidup Sihat</div>
+        </div>
+      </a>
+    </div>
+    
+    <div class="nav-links">
+      <a href="../index.html">Utama</a>
+      <a href="profil-korporat.html">Profil Korporat</a>
+      <a href="perkhidmatan.html">Perkhidmatan</a>
+      <a href="maklumat-pengguna.html">Maklumat</a>
+      <a href="inovasi-teknologi.html">Inovasi</a>
+      <a href="galeri.html">Galeri</a>
+      <a href="login.html" class="login-btn">Login</a>
+    </div>
+    
+    <div class="search-bar">
+      <input type="text" placeholder="🔍 Cari..." />
+    </div>
+  </nav>
+
+  <div class="login-container">
+    <div class="login-header">
+      <h1>Log Masuk</h1>
+      <p>Sila log masuk ke akaun anda</p>
+    </div>
+    
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="username">No. Akaun / ID Pengguna</label>
+        <input type="text" id="username" placeholder="Masukkan no. akaun atau ID" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="password">Kata Laluan</label>
+        <input type="password" id="password" placeholder="Masukkan kata laluan" required>
+      </div>
+      
+      <div class="form-group">
+        <button type="submit" class="login-btn-full">Log Masuk</button>
+      </div>
+    </form>
+    
+    <div class="login-links">
+      <a href="lupa-kata-laluan.html">Lupa Kata Laluan?</a>
+      <a href="daftar-akaun.html">Daftar Akaun Baru</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>Syarikat Air Perlis</h3>
+        <p>&copy; 2025 Syarikat Air Perlis. Semua Hakcipta Terpelihara.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      // Simulate login process
+      showNotification('Log masuk berjaya! Mengalihkan ke dashboard...', 'success');
+      setTimeout(() => {
+        window.location.href = 'dashboard.html';
+      }, 2000);
+    });
+  </script>
+  <script src="../script.js"></script>
+</body>
+</html>
